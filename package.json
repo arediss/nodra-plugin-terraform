@@ -1,0 +1,19 @@
+{
+  "name": "nodra-plugin-terraform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Import Terraform .tfstate files as a Nodra diagram.",
+  "scripts": {
+    "build": "node build-plugin.mjs ."
+  },
+  "dependencies": {
+    "@dagrejs/dagre": "^1.1.4",
+    "nanoid": "^5.0.9"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@xyflow/react": "^12.3.6",
+    "esbuild": "^0.25.0",
+    "react": "^18.3.1"
+  }
+}

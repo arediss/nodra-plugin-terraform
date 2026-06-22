@@ -1,0 +1,12 @@
+{
+  "id": "com.nodra.terraform",
+  "name": "Terraform Import",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "description": "Importe un état Terraform (.tfstate) en diagramme d'architecture.",
+  "author": "Nodra",
+  "permissions": ["importers"],
+  "main": "index.ts",
+  "category": "importers",
+  "keywords": ["terraform", "iac", "import"]
+}
